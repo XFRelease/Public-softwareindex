@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "生成时间": "2026-12-17T06:01:19+08:00",
+  "生成时间": "2026-12-17T06:03:31+08:00",
   "仓库名": "先锋工作室",
   "GitHubOwner": "XFRelease",
   "软件": [
@@ -379,7 +379,7 @@
       "英文名": "xfbot",
       "文件夹名": "xfbot",
       "中文名": "先锋机器人插件",
-      "中文分类": "方舟进化",
+      "中文分类": "方舟生存进化",
       "英文分类": "ArkEvolved",
       "类型": "插件",
       "定价": "免费",
@@ -394,12 +394,12 @@
       "版本": [
         {
           "版本号": "1.36",
-          "发布时间": "2026-12-17T06:00:51+08:00",
+          "发布时间": "2026-12-17T06:03:06+08:00",
           "大小": 2231113,
           "Sha256": "031b5378c8c8817d8c2232027f42f391eccd3527effb5708e4ddcd40ee4c0844",
           "Tag": "v1.36",
           "GitHub": "https://github.com/XFRelease/ArkEvolved_xfbot/releases/download/v1.36/xfbot_v1.36.zip",
-          "百度": "https://pan.baidu.com/s/1OxMoB3ybo8Kog5GbkaBlJw?pwd=cteb",
+          "百度": "https://pan.baidu.com/s/16iI2IQgroqzjT-fr0X-tjw?pwd=36yt",
           "备注": null
         }
       ]
