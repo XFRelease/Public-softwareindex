@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "生成时间": "2026-12-23T09:41:03+08:00",
+  "生成时间": "2026-12-23T10:01:45+08:00",
   "仓库名": "先锋工作室",
   "GitHubOwner": "XFRelease",
   "软件": [
@@ -430,6 +430,36 @@
           "Tag": "v1.2",
           "GitHub": null,
           "百度": "https://pan.baidu.com/s/1uiPQwm7plkXQNQvkDOMYBQ?pwd=bmtg",
+          "备注": null
+        }
+      ]
+    },
+    {
+      "ID": 15,
+      "英文名": "Permissions",
+      "文件夹名": "Permissions",
+      "中文名": "必装插件",
+      "中文分类": "方舟生存进化",
+      "英文分类": "ArkEvolved",
+      "类型": "插件",
+      "定价": "免费",
+      "价格": null,
+      "阶段": "正式版",
+      "简介": "Manage permissions groups",
+      "文档": {
+        "服主教程": "https://XFRelease.github.io/ArkEvolved_Permissions/docs/%E6%9C%8D%E4%B8%BB%E6%95%99%E7%A8%8B.html",
+        "玩家教程": "https://XFRelease.github.io/ArkEvolved_Permissions/docs/%E7%8E%A9%E5%AE%B6%E6%95%99%E7%A8%8B.html",
+        "软件简介": "https://XFRelease.github.io/ArkEvolved_Permissions/docs/%E8%BD%AF%E4%BB%B6%E7%AE%80%E4%BB%8B.html"
+      },
+      "版本": [
+        {
+          "版本号": "1.5",
+          "发布时间": "2026-12-23T10:01:22+08:00",
+          "大小": 1751222,
+          "Sha256": "e2790f8b505bb21403b40891e21a936161bc5eee6a1e9a1bb85531534ca9e1d3",
+          "Tag": "v1.5",
+          "GitHub": "https://github.com/XFRelease/ArkEvolved_Permissions/releases/download/v1.5/Permissions_v1.5.zip",
+          "百度": "https://pan.baidu.com/s/1GVOW18jm-zkavdvCIogcjA?pwd=5ggz",
           "备注": null
         }
       ]
