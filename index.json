@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "生成时间": "2026-12-17T06:04:02+08:00",
+  "生成时间": "2026-12-23T09:10:01+08:00",
   "仓库名": "先锋工作室",
   "GitHubOwner": "XFRelease",
   "软件": [
@@ -393,13 +393,13 @@
       },
       "版本": [
         {
-          "版本号": "1.36",
-          "发布时间": "2026-12-17T06:03:06+08:00",
-          "大小": 2231113,
-          "Sha256": "031b5378c8c8817d8c2232027f42f391eccd3527effb5708e4ddcd40ee4c0844",
-          "Tag": "v1.36",
-          "GitHub": "https://github.com/XFRelease/ArkEvolved_xfbot/releases/download/v1.36/xfbot_v1.36.zip",
-          "百度": "https://pan.baidu.com/s/16iI2IQgroqzjT-fr0X-tjw?pwd=36yt",
+          "版本号": "1.00",
+          "发布时间": "2026-12-23T09:09:26+08:00",
+          "大小": 2272469,
+          "Sha256": "9e510f4a711a3b32b66d25caf43950c0147d758f55cca0148c2b991b71fbefcc",
+          "Tag": "v1.00",
+          "GitHub": "https://github.com/XFRelease/ArkEvolved_xfbot/releases/download/v1.00/xfbot_v1.00.zip",
+          "百度": "https://pan.baidu.com/s/1awGiUtqRL6Mh-m9rnrZ2iA?pwd=m4na",
           "备注": null
         }
       ]
