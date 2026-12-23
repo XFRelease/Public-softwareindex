@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "生成时间": "2026-12-23T09:10:01+08:00",
+  "生成时间": "2026-12-23T09:12:47+08:00",
   "仓库名": "先锋工作室",
   "GitHubOwner": "XFRelease",
   "软件": [
@@ -400,6 +400,36 @@
           "Tag": "v1.00",
           "GitHub": "https://github.com/XFRelease/ArkEvolved_xfbot/releases/download/v1.00/xfbot_v1.00.zip",
           "百度": "https://pan.baidu.com/s/1awGiUtqRL6Mh-m9rnrZ2iA?pwd=m4na",
+          "备注": null
+        }
+      ]
+    },
+    {
+      "ID": 14,
+      "英文名": "Unicode Rcon",
+      "文件夹名": "UnicodeRcon",
+      "中文名": "必装插件",
+      "中文分类": "方舟生存进化",
+      "英文分类": "ArkEvolved",
+      "类型": "插件",
+      "定价": "免费",
+      "价格": null,
+      "阶段": "正式版",
+      "简介": "Unicode support for RCON",
+      "文档": {
+        "服主教程": null,
+        "玩家教程": null,
+        "软件简介": null
+      },
+      "版本": [
+        {
+          "版本号": "1.2",
+          "发布时间": "2026-12-23T09:12:25+08:00",
+          "大小": 0,
+          "Sha256": null,
+          "Tag": "v1.2",
+          "GitHub": null,
+          "百度": "https://pan.baidu.com/s/1c8idJIXv_2AHxDVVuSmg7w?pwd=7sdn",
           "备注": null
         }
       ]
