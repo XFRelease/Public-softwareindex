@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "生成时间": "2026-12-26T11:33:48+08:00",
+  "生成时间": "2026-12-26T11:35:30+08:00",
   "仓库名": "先锋工作室",
   "GitHubOwner": "XFRelease",
   "软件": [
@@ -400,7 +400,7 @@
           "Tag": "v1.05",
           "GitHub": "https://github.com/XFRelease/ArkEvolved_xfbot/releases/download/v1.05/xfbot_v1.05.zip",
           "百度": "https://pan.baidu.com/s/1gfHm186fuv4JsrH4SuLzhA?pwd=ssny",
-          "备注": null
+          "备注": "1.增加服主云端，主要用来给服主测试的，支持物品原ID下载和新ID下载\r\n2.增加防刷恐龙，原理就是同ID恐死1次，再出现同ID的恐龙被人骑的时候会被拒绝\r\n3.云端物品下载时保持原ID"
         },
         {
           "版本号": "1.03",
